@@ -1,0 +1,17 @@
+============================================================
+STUDENT GRADE CALCULATOR - RESULTS
+============================================================
+
+Name                 |  Math |   Sci |   Eng |   Avg | Grade | Comment
+------------------------------------------------------------------------------------------
+John Smith           |  85.0 |  92.0 |  88.0 |  88.3 |   B   | Very Good! You're doing well.
+Sarah Johnson        |  78.0 |  81.0 |  85.0 |  81.3 |   B   | Very Good! You're doing well.
+Mike Brown           |  95.0 |  98.0 |  92.0 |  95.0 |   A   | Excellent! Keep up the great work!
+
+============================================================
+CLASS STATISTICS
+============================================================
+Total Students:  3
+Class Average:   88.2
+Highest Average: 95.0
+Lowest Average:  81.3
